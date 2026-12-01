@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>C Shiva Teja Reddy — Portfolio</title>
+    <meta
+      name="description"
+      content="Personal portfolio website for C Shiva Teja Reddy, AI & Machine Learning student at REVA University."
+    />
+    <meta property="og:title" content="C Shiva Teja Reddy — Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal portfolio website for C Shiva Teja Reddy, AI & Machine Learning student at REVA University."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Google Fonts: Plus Jakarta Sans (Display/Headings) & DM Sans (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Fixed Top Navigation Bar -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#introduction" class="brand-name">C Shiva Teja Reddy</a>
+
+        <nav class="nav-desktop" aria-label="Primary navigation">
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#certifications" class="nav-link">Achievements</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#resume" class="btn btn-primary btn-sm header-cta">Resume</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <span class="menu-bar" aria-hidden="true"></span>
+            <span class="menu-bar" aria-hidden="true"></span>
+            <span class="menu-bar" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Collapsible Navigation -->
+      <nav class="nav-mobile" id="mobile-nav" aria-label="Mobile navigation" hidden>
+        <div class="container nav-mobile-inner">
+          <a href="#introduction" class="mobile-link">Introduction</a>
+          <a href="#education" class="mobile-link">Education</a>
+          <a href="#skills" class="mobile-link">Technical Skills</a>
+          <a href="#projects" class="mobile-link">Projects</a>
+          <a href="#certifications" class="mobile-link">Certifications &amp; Achievements</a>
+          <a href="#resume" class="mobile-link">Resume</a>
+          <a href="#contact" class="mobile-link">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- 1. Introduction (Hero Section) -->
+      <section class="hero-section" id="introduction" aria-labelledby="hero-heading">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-location">Andhra Pradesh, India</p>
+            <h1 id="hero-heading" class="hero-title">C Shiva Teja Reddy</h1>
+            <p class="hero-tagline">
+              AI &amp; Machine Learning Student | Python | Web Development
+            </p>
+            <p class="hero-bio">
+              Undergraduate student in Artificial Intelligence and Machine Learning at REVA
+              University, building practical skills in Python, machine learning, and web
+              development.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <!-- Replace assets/resume.pdf with your real resume file -->
+              <a
+                href="assets/resume.pdf"
+                download="C_Shiva_Teja_Reddy_Resume.pdf"
+                class="btn btn-secondary"
+              >
+                Download Resume
+              </a>
+            </div>
+          </div>
+
+          <!-- Architectural Visual Panel -->
+          <div class="hero-visual" aria-hidden="true">
+            <div class="visual-frame">
+              <svg
+                class="visual-svg"
+                viewBox="0 0 440 360"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-label="Abstract geometric diagram representing AI, machine learning nodes, and structured engineering"
+              >
+                <defs>
+                  <pattern
+                    id="subtle-grid"
+                    width="32"
+                    height="32"
+                    patternUnits="userSpaceOnUse"
+                  >
+                    <path
+                      d="M 32 0 L 0 0 0 32"
+                      fill="none"
+                      stroke="rgba(255,255,255,0.06)"
+                      stroke-width="1"
+                    />
+                  </pattern>
+                </defs>
+                <rect width="440" height="360" fill="url(#subtle-grid)" />
+                <!-- Connection lines -->
+                <line x1="88" y1="110" x2="215" y2="82" stroke="rgba(147,197,253,0.35)" stroke-width="1.5" />
+                <line x1="88" y1="110" x2="215" y2="180" stroke="rgba(147,197,253,0.35)" stroke-width="1.5" />
+                <line x1="88" y1="248" x2="215" y2="180" stroke="rgba(147,197,253,0.35)" stroke-width="1.5" />
+                <line x1="88" y1="248" x2="215" y2="274" stroke="rgba(147,197,253,0.35)" stroke-width="1.5" />
+                <line x1="215" y1="82" x2="348" y2="144" stroke="rgba(59,130,246,0.75)" stroke-width="2" />
+                <line x1="215" y1="180" x2="348" y2="144" stroke="rgba(59,130,246,0.75)" stroke-width="2" />
+                <line x1="215" y1="180" x2="348" y2="232" stroke="rgba(147,197,253,0.35)" stroke-width="1.5" />
+                <line x1="215" y1="274" x2="348" y2="232" stroke="rgba(147,197,253,0.35)" stroke-width="1.5" />
+
+                <!-- Outer frame lines -->
+                <rect
+                  x="44"
+                  y="40"
+                  width="352"
+                  height="280"
+                  rx="8"
+                  stroke="rgba(255,255,255,0.12)"
+                  stroke-width="1"
+                />
+
+                <!-- Input layer nodes -->
+                <circle cx="88" cy="110" r="14" fill="#0F294D" stroke="#60A5FA" stroke-width="2" />
+                <circle cx="88" cy="248" r="14" fill="#0F294D" stroke="#60A5FA" stroke-width="2" />
+
+                <!-- Hidden layer nodes -->
+                <circle cx="215" cy="82" r="16" fill="#163866" stroke="#93C5FD" stroke-width="2" />
+                <circle cx="215" cy="180" r="20" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5" />
+                <circle cx="215" cy="274" r="16" fill="#163866" stroke="#93C5FD" stroke-width="2" />
+
+                <!-- Output layer nodes -->
+                <rect x="332" y="128" width="32" height="32" rx="6" fill="#2563EB" stroke="#DBEAFE" stroke-width="2" />
+                <rect x="332" y="216" width="32" height="32" rx="6" fill="#0F294D" stroke="#60A5FA" stroke-width="2" />
+              </svg>
+              <div class="visual-caption">
+                <span class="visual-caption-title">B.Tech AI &amp; Machine Learning</span>
+                <span class="visual-caption-sub">REVA University · Bengaluru</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Education -->
+      <section class="section section-alt" id="education" aria-labelledby="education-heading">
+        <div class="container">
+          <header class="section-header reveal">
+            <h2 id="education-heading" class="section-title">Education</h2>
+            <p class="section-subtitle">
+              Academic foundation in artificial intelligence, machine learning, and core sciences.
+            </p>
+          </header>
+
+          <ol class="timeline" aria-label="Academic timeline">
+            <!-- Replace [Graduation Year] with your expected graduation year -->
+            <li class="timeline-item reveal">
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <article class="card timeline-card">
+                <div class="timeline-meta">
+                  <span class="meta-primary">REVA University, Bengaluru</span>
+                  <span class="meta-separator" aria-hidden="true">&middot;</span>
+                  <span class="meta-secondary tabular-nums">Expected [Graduation Year]</span>
+                </div>
+                <h3 class="card-title">B.Tech in Artificial Intelligence and Machine Learning</h3>
+                <p class="card-text">
+                  Pursuing undergraduate studies focused on Python programming, foundational
+                  machine learning models, data visualization, and full-stack web fundamentals.
+                </p>
+              </article>
+            </li>
+
+            <li class="timeline-item reveal">
+              <span class="timeline-marker" aria-hidden="true"></span>
+              <article class="card timeline-card">
+                <div class="timeline-meta">
+                  <span class="meta-primary">Sri Chaitanya Junior College, Kurnool</span>
+                  <span class="meta-separator" aria-hidden="true">&middot;</span>
+                  <span class="meta-secondary tabular-nums">CGPA 9.6</span>
+                </div>
+                <h3 class="card-title">Intermediate (Class XI and XII)</h3>
+                <p class="card-text">
+                  Completed higher secondary education with a strong academic record in mathematics
+                  and physical sciences, graduating with a 9.6 CGPA.
+                </p>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 3. Technical Skills -->
+      <section class="section" id="skills" aria-labelledby="skills-heading">
+        <div class="container">
+          <header class="section-header reveal">
+            <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">
+              Core languages, web technologies, and AI foundations applied across academic and hackathon projects.
+            </p>
+          </header>
+
+          <div class="skills-grid">
+            <article class="card skill-group reveal">
+              <h3 class="skill-group-title">Programming</h3>
+              <ul class="skill-list" aria-label="Programming skills">
+                <li class="skill-tag">Python</li>
+                <li class="skill-tag">JavaScript</li>
+              </ul>
+            </article>
+
+            <article class="card skill-group reveal">
+              <h3 class="skill-group-title">Web Development</h3>
+              <ul class="skill-list" aria-label="Web Development skills">
+                <li class="skill-tag">HTML</li>
+                <li class="skill-tag">CSS</li>
+                <li class="skill-tag">JavaScript</li>
+              </ul>
+            </article>
+
+            <article class="card skill-group reveal">
+              <h3 class="skill-group-title">AI &amp; Machine Learning</h3>
+              <ul class="skill-list" aria-label="AI and Machine Learning skills">
+                <li class="skill-tag">Machine Learning Basics</li>
+                <li class="skill-tag">AI Fundamentals</li>
+              </ul>
+            </article>
+
+            <article class="card skill-group reveal">
+              <h3 class="skill-group-title">Data Visualization</h3>
+              <ul class="skill-list" aria-label="Data Visualization skills">
+                <li class="skill-tag">Data Visualization</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Projects -->
+      <section class="section section-alt" id="projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <header class="section-header reveal">
+            <h2 id="projects-heading" class="section-title">Projects</h2>
+            <p class="section-subtitle">
+              Applied engineering work focused on practical problem-solving and computer-aided safety.
+            </p>
+          </header>
+
+          <!-- Project cards are rendered dynamically from the projects array in script.js -->
+          <div class="projects-grid" id="projects-grid"></div>
+        </div>
+      </section>
+
+      <!-- 5. Certifications and Achievements -->
+      <section class="section" id="certifications" aria-labelledby="certifications-heading">
+        <div class="container">
+          <header class="section-header reveal">
+            <h2 id="certifications-heading" class="section-title">
+              Certifications &amp; Achievements
+            </h2>
+            <p class="section-subtitle">
+              Verified coursework credentials and competitive hackathon participation.
+            </p>
+          </header>
+
+          <div class="credentials-grid">
+            <article class="card credential-panel reveal">
+              <h3 class="credential-heading">Certifications</h3>
+              <ul class="credential-list">
+                <li class="credential-item">
+                  <span class="credential-title">Python Programming</span>
+                  <span class="credential-issuer">IBM</span>
+                </li>
+                <li class="credential-item">
+                  <span class="credential-title">Data Visualization</span>
+                  <span class="credential-issuer">IBM</span>
+                </li>
+                <li class="credential-item">
+                  <span class="credential-title">Artificial Intelligence Course Completion</span>
+                  <span class="credential-issuer">Corizo</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="card credential-panel reveal">
+              <h3 class="credential-heading">Achievements</h3>
+              <ul class="credential-list">
+                <li class="credential-item">
+                  <span class="credential-title">Participant, Smart India Hackathon (SIH)</span>
+                  <span class="credential-issuer">MineSafe Vision</span>
+                </li>
+                <li class="credential-item">
+                  <span class="credential-title">Participant, 24-Hour Hackathon</span>
+                  <span class="credential-issuer">Rapid Prototyping</span>
+                </li>
+                <li class="credential-item">
+                  <span class="credential-title tabular-nums">Class XII CGPA 9.6</span>
+                  <span class="credential-issuer">Sri Chaitanya Junior College</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Resume -->
+      <section class="section section-navy" id="resume" aria-labelledby="resume-heading">
+        <div class="container resume-banner reveal">
+          <div class="resume-copy">
+            <h2 id="resume-heading" class="resume-title">Resume</h2>
+            <p class="resume-text">
+              Download a complete copy of my academic background, technical skills, hackathon
+              experience, and certifications.
+            </p>
+          </div>
+          <!-- Replace assets/resume.pdf with your real resume file -->
+          <a
+            href="assets/resume.pdf"
+            download="C_Shiva_Teja_Reddy_Resume.pdf"
+            class="btn btn-accent-on-dark"
+          >
+            Download Resume
+          </a>
+        </div>
+      </section>
+
+      <!-- 7. Contact -->
+      <section class="section" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <header class="section-header reveal">
+            <h2 id="contact-heading" class="section-title">Contact</h2>
+            <p class="section-subtitle">
+              Based in Andhra Pradesh, India. Open to internships, collaborative projects, and learning opportunities.
+            </p>
+          </header>
+
+          <div class="contact-grid">
+            <a
+              href="mailto:chitlashivateja8099@gmail.com"
+              class="card contact-card reveal"
+              aria-label="Send email to chitlashivateja8099@gmail.com"
+            >
+              <span class="contact-label">Email</span>
+              <span class="contact-value">chitlashivateja8099@gmail.com</span>
+            </a>
+
+            <a
+              href="tel:+918099311552"
+              class="card contact-card reveal"
+              aria-label="Call +91 8099311552"
+            >
+              <span class="contact-label">Phone</span>
+              <span class="contact-value tabular-nums">+91 8099311552</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/chitla-shivateja-reddy-9b734b384/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="card contact-card reveal"
+              aria-label="Visit LinkedIn profile (opens in a new tab)"
+            >
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">chitla-shivateja-reddy-9b734b384</span>
+            </a>
+
+            <a
+              href="https://github.com/chitlashivateja8099-art"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="card contact-card reveal"
+              aria-label="Visit GitHub profile (opens in a new tab)"
+            >
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/chitlashivateja8099-art</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-text">
+          &copy; <span id="current-year">2026</span> C Shiva Teja Reddy. All rights reserved.
+        </p>
+        <p class="footer-location">Andhra Pradesh, India</p>
+      </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
